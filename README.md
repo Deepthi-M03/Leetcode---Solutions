@@ -84,6 +84,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Deepthi-M03/Leetcode---Solutions/tree/master/0278-first-bad-version) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Deepthi-M03/Leetcode---Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Deepthi-M03/Leetcode---Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Deepthi-M03/Leetcode---Solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -224,4 +225,8 @@
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Deepthi-M03/Leetcode---Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Deepthi-M03/Leetcode---Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Deepthi-M03/Leetcode---Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
